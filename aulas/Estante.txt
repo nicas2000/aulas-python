@@ -1,0 +1,3 @@
+{'titulo': '1', 'autor': 'a', 'estado': 'n'}
+{'titulo': '2', 'autor': 'b', 'estado': 's'}
+{'titulo': '3', 'autor': 'c', 'estado': 's'}

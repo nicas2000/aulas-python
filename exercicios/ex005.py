@@ -1,0 +1,10 @@
+opcao=input("--- Calculadora ---\n[ 1 ] - Tabuada\n[ 2 ] - Calculadora\n[ 3 ] - Fatorial\n[ 4 ] - Números primos\n")
+print("Escolheste a opção",opcao)
+
+print("--- Calculadora ---")
+print("[ 1 ] – Tabuada")
+print("[ 2 ] – Calculadora")
+print("[ 3 ] – Fatorial")
+print("[ 4 ] – Números primos")
+opcao=input("-->")
+print("Escolheste a opção",opcao)

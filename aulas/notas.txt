@@ -1,0 +1,8 @@
+Nota 1 --> 7.0
+Nota 2 --> 13.0
+Nota 3 --> 15.0
+Nota 4 --> 16.0
+Nota 5 --> 11.0
+Media das Notas -- 12.4
+A maior nota -- 16.0
+A menor nota -- 7.0
